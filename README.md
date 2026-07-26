@@ -5,7 +5,7 @@ This project was built as part of a frontend web development internship assignme
 
 ## Live Demo
 
-- Live URL: https://your-vercel-url.vercel.app
+- Live URL: https://tcongs-home-weld.vercel.app
 
 ## Features
 
